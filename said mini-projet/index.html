@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>DISCOVER MOROCCO – The Kingdom of Wonders</title>
+  <meta name="description" content="Explore Morocco's imperial cities, historic monuments, deserts, mountains and Atlantic coastline. Plan your journey through culture, history and timeless beauty.">
+  <meta name="keywords" content="Morocco, travel, tourism, Marrakech, Fes, Chefchaouen, Sahara, Atlas Mountains, Essaouira">
+  <meta name="author" content="Discover Morocco">
+  <meta property="og:title" content="DISCOVER MOROCCO – The Kingdom of Wonders">
+  <meta property="og:description" content="A journey through culture, history and timeless beauty.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#5C1A1B">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Cormorant Garamond (display), Jost (body), Noto Naskh Arabic (Arabic UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader__name">DISCOVER MOROCCO</span>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ A. NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a href="#home" class="logo" aria-label="DISCOVER MOROCCO, back to top">
+        <span class="logo__mark" aria-hidden="true">✦</span>
+        <span class="logo__text">DISCOVER MOROCCO</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#destinations" data-i18n="nav.destinations">Destinations</a></li>
+          <li><a href="#heritage" data-i18n="nav.heritage">Heritage</a></li>
+          <li><a href="#experiences" data-i18n="nav.experiences">Experiences</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#about" data-i18n="nav.about">About Morocco</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ B. HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero__media" src="assets/images/hero.jpg" alt="The kasbah of Ait Ben Haddou at sunset" fetchpriority="high">
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title" id="hero-title">
+          <span data-i18n="hero.t1">Discover the Magic</span>
+          <span data-i18n="hero.t2">of Morocco</span>
+        </h1>
+        <p class="hero__sub" data-i18n="hero.sub">A Journey Through Culture, History and Timeless Beauty</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#destinations" data-i18n="hero.explore">Explore Destinations</a>
+          <a class="btn btn--ghost" href="#about" data-i18n="hero.discover">Discover More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ C. CITIES ============ -->
+    <section class="section" id="destinations" aria-labelledby="destinations-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="destinations-title" data-i18n="sec.destinations">Twelve Cities, Twelve Characters</h2>
+          <p>From the ochre walls of Marrakech to the blue lanes of Chefchaouen, each city tells a different chapter of the kingdom.</p>
+        </header>
+        <div class="city-grid" id="cities-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ D. HERITAGE ============ -->
+    <section class="section section--sand" id="heritage" aria-labelledby="heritage-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="heritage-title" data-i18n="sec.heritage">Monuments That Outlast Empires</h2>
+          <p>Mosques, palaces, Roman ruins and fortified villages that have witnessed nearly two thousand years of history.</p>
+        </header>
+        <div class="heritage-list" id="heritage-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ E. NATURAL WONDERS ============ -->
+    <section class="section section--dark" id="natural" aria-labelledby="natural-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="natural-title" data-i18n="sec.natural">Wild Morocco</h2>
+          <p>Desert dunes, snow-capped summits, gorges and Atlantic arches. The landscapes change every few hours.</p>
+        </header>
+        <div class="nature-grid" id="nature-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ F. EXPERIENCES ============ -->
+    <section class="section" id="experiences" aria-labelledby="experiences-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="experiences-title" data-i18n="sec.experiences">Living the Culture</h2>
+          <p>Slow, sensory and authentic. These are the moments that stay with visitors long after they leave.</p>
+        </header>
+        <ul class="exp-grid">
+          <li class="reveal"><h3>Traditional cuisine</h3><p>Tagine simmered in clay, couscous on Fridays and sweet pastries shared with strong tea.</p></li>
+          <li class="reveal"><h3>Zellige and architecture</h3><p>Watch artisans cut thousands of tiny glazed tiles into geometric stars by hand.</p></li>
+          <li class="reveal"><h3>Clothing and craftsmanship</h3><p>Djellaba weaving, leather goods in Fes and silver jewellery from Berber workshops.</p></li>
+          <li class="reveal"><h3>Music and festivals</h3><p>Gnawa rhythms in Essaouira, Andalusian chaabi in Fes and open-air festivals across the year.</p></li>
+          <li class="reveal"><h3>The souks</h3><p>Spices, lanterns, carpets and copper, bargained for over a glass of mint tea.</p></li>
+          <li class="reveal"><h3>Mint tea culture</h3><p>Poured from height in a slow ritual of hospitality, served to guests as a gesture of welcome.</p></li>
+          <li class="reveal"><h3>Desert adventures</h3><p>Camel trekking at dusk, overnight camps under the stars and sandboarding on the dunes.</p></li>
+          <li class="reveal"><h3>Traditional hammams</h3><p>A ritual of steam, black soap and kessa scrubs in the historic bathhouses of Marrakech and Fes.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ G. INTERACTIVE MAP ============ -->
+    <section class="section section--sand" id="map" aria-labelledby="map-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="map-title" data-i18n="sec.map">The Kingdom on a Map</h2>
+          <p>Select a pin to read about a destination. Gold pins are cities, outlined pins are natural sites.</p>
+        </header>
+        <div class="map-layout">
+          <div class="map-stage" id="map-stage" role="region" aria-label="Interactive map of Morocco"></div>
+          <aside class="map-info" id="map-info" aria-live="polite">
+            <h3>Choose a destination</h3>
+            <p>Select a city or natural site on the map to explore it.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ H. GALLERY ============ -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="gallery-title" data-i18n="sec.gallery">Gallery</h2>
+        </header>
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="cities" aria-pressed="false">Cities</button>
+          <button class="filter" type="button" data-filter="heritage" aria-pressed="false">Heritage</button>
+          <button class="filter" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+          <button class="filter" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ I. ABOUT ============ -->
+    <section class="section section--dark" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="assets/images/about.jpg" alt="Traditional Moroccan courtyard with zellige tilework" loading="lazy" decoding="async">
+        </div>
+        <div class="about-text reveal">
+          <h2 id="about-title" data-i18n="sec.about">Where Continents Meet</h2>
+          <p>Morocco sits at the meeting point of Africa, Europe and the Arab world, a crossroads of Berber, Arab, Andalusian, Jewish and sub-Saharan influences. Its cities hold centuries of learning, trade and craft.</p>
+          <p>Geography is just as varied: Atlantic and Mediterranean shores, the Rif and Atlas ranges, and the open Sahara, all within a few days' travel. Hospitality is not a tourist service here. It is a value that greets every guest at the door.</p>
+          <dl class="stats">
+            <div><dt>Featured cities</dt><dd data-count="12">0</dd></div>
+            <div><dt>Years of history in Fes</dt><dd data-count="1200">0</dd></div>
+            <div><dt>Kilometres of coastline</dt><dd data-count="3500">0</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ J. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true">✦</span>
+          <span class="logo__text">DISCOVER MOROCCO</span>
+        </a>
+        <p class="footer-tagline">The Kingdom of Wonders.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h2.5V4.5H14c-2.5 0-4 1.6-4 4.2V11H7.5v3.5H10V21h3.5v-6.5h2.6l.4-3.5h-3V8.7c0-.5.3-.7.5-.7z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9l5 3-5 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3 class="footer-title">Explore</h3>
+        <ul>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#heritage">Heritage</a></li>
+          <li><a href="#natural">Natural wonders</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About Morocco</a></li>
+        </ul>
+      </nav>
+
+      <address class="contact">
+        <h3 class="footer-title">Contact</h3>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p><a href="tel:+212000000000">+212 000 000 000</a></p>
+        <p>Your address, Morocco</p>
+      </address>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Discover Morocco. All rights reserved.</p>
+      <p>Photography: placeholder credits, replace with your sources.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" class="to-top" id="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close photo">×</button>
+    <button class="lightbox__prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox__figure" id="lb-figure">
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lightbox__next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
